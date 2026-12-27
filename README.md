@@ -10,6 +10,12 @@
 
 Релизы для Windows x64 подписаны ключом проекта. Пакеты проверяются по SHA-256. У установщика нет сертификата Windows Authenticode.
 
+## Звук из другого источника
+
+Откройте «Озвучка» → «Звук из другого источника». Во вкладке «Торрент» можно выбрать аудиофайл или посмотреть дорожки внутри видео. Во вкладке «Онлайн» можно вставить прямую HTTPS-ссылку на видео с поддержкой чтения по частям. Для фильмов из каталога здесь же доступны отдельные дорожки LordFilm, если плеер их предоставляет.
+
+Для встроенного звука из раздачи [WebTorrent](https://github.com/webtorrent/webtorrent) соединяется с участниками напрямую с этого ПК, даже при внешнем TorrServer. Вместе со звуком могут прийти фрагменты видео. Если для извлечения потребуется больше 72% файла или 512 МБ, Vibes остановит загрузку.
+
 ## Исходный код и лицензии
 
 Код Windows-клиента и сборочные сценарии находятся в `Vibes-Source.zip` каждого выпуска. Приложение основано на [Vibes](https://github.com/olegsilver6/Vibes) и распространяется на условиях GPL-3.0. В комплекте используются [Electron](https://github.com/electron/electron), [VLC](https://www.videolan.org/vlc/download-sources.html), [TorrServer](https://github.com/YouROK/TorrServer), [Lampac NextGen](https://github.com/lampac-nextgen/lampac/releases/tag/1.93.2) и [ASP.NET Core Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Лицензии отдельных компонентов входят в их пакеты.
